@@ -2,6 +2,14 @@
 
 매일 올라오는 자동화 논문(Daily_Paper_*.md) 중에서 수현 님이 직접 골라 저장하라고 한 논문만 모아 두는 목록입니다. 새로 고르시면 이 파일에 계속 추가합니다. 최신 항목이 위에 옵니다.
 
+### A single-strand dual-nick strategy enhances prime editing efficiency and precision
+- 저장일: 2026-11-30 (출처: Daily_Paper_11-29-26.md)
+- 저자: Liu Y, Chen R, Li J, Cao Y, Zhang X, Ouyang D, Bi C
+- 저널: iScience (2026)
+- DOI: 10.1016/j.isci.2026.118278
+- 링크: https://doi.org/10.1016/j.isci.2026.118278
+- 요약: 편집 대상 가닥(edited strand)에만 두 번째 닉을 추가하는 sdPE 전략입니다. 반대 가닥을 자르지 않아 이중가닥 절단이 생기지 않으므로, 시험한 20개 유전자좌 대부분에서 기존 PE2/PE3/PE4max/PE5max보다 편집 효율은 높고 indel 빈도는 낮았습니다.
+
 ### Engineered integrase ePai enables efficient large DNA fragment integration
 - 저장일: 2026-11-26 (출처: Daily_Paper_11-26-26.md)
 - 저자: Chen Z, Zhuang K, Wang M, Sun A, Fu P, Chen X, Zhang N, Zhu M, Zhao J, Zhang X, Gao G
