@@ -8,7 +8,7 @@
 - 저널: iScience (2026)
 - DOI: 10.1016/j.isci.2026.118278
 - 링크: https://doi.org/10.1016/j.isci.2026.118278
-- 요약: 편집 대상 가닥(edited strand)에만 두 번째 닉을 추가하는 sdPE 전략입니다. 반대 가닥을 자르지 않아 이중가닥 절단이 생기지 않으므로, 시험한 20개 유전자좌 대부분에서 기존 PE2/PE3/PE4max/PE5max보다 편집 효율은 높고 indel 빈도는 낮았습니다.
+- 요약: 편집 대상 가닥(edited strand)에만 두 번째 닉을 추가하는 sdPE 전략입니다. 보조 sgRNA가 pegRNA 닉에서 17–130 bp(권장 38–84 bp) 떨어진 같은 가닥을 Cas9(H840A)로 자르며, 5′-flap 제거를 촉진해 효율을 올린다는 가설입니다. 양쪽 가닥을 자르지 않으므로 DSB 위험이 없고, 20개 유전자좌에서 sdPE2는 17/20, sdPE3는 14/20, sdPE4max는 14/20, sdPE5max는 9/20으로 모체 시스템을 능가했습니다. indel 빈도는 대부분 유전자좌에서 뚜렷한 증가 없이 유지되었습니다.
 
 ### Engineered integrase ePai enables efficient large DNA fragment integration
 - 저장일: 2026-11-26 (출처: Daily_Paper_11-26-26.md)
